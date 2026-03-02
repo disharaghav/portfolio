@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Animated Gradient Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #051923, #003554, #051923, #012a4a);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color: white;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    background: #071c2c;
+    padding: 40px 60px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0,195,255,0.2);
+    animation: glowPulse 3s infinite;
+}
+
+/* Animated Glow */
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 20px rgba(0,195,255,0.2); }
+    50% { box-shadow: 0 0 40px rgba(0,195,255,0.5); }
+    100% { box-shadow: 0 0 20px rgba(0,195,255,0.2); }
+}
+
+/* Floating Graphics Circles */
+.container::before,
+.container::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(0,195,255,0.1);
+    animation: float 6s ease-in-out infinite;
+}
+
+.container::before {
+    width: 200px;
+    height: 200px;
+    top: -50px;
+    right: -50px;
+}
+
+.container::after {
+    width: 150px;
+    height: 150px;
+    bottom: -40px;
+    left: -40px;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Navbar Animation */
+nav a {
+    text-decoration: none;
+    color: #ccc;
+    margin-left: 25px;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #00c3ff;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav .active::after {
+    width: 100%;
+}
+
+nav a:hover,
+nav .active {
+    color: #00c3ff;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Fade In Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    max-width: 550px;
+    animation: fadeUp 1s ease forwards;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #00c3ff;
+}
+
+.hero-text h2 {
+    font-size: 24px;
+    color: #00c3ff;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #bbb;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.primary {
+    background: #00c3ff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    margin-right: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.primary:hover {
+    background: #009edb;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,195,255,0.4);
+}
+
+.outline {
+    background: transparent;
+    border: 2px solid #00c3ff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    color: #00c3ff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.outline:hover {
+    background: #00c3ff;
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* Social Icons */
+.socials i {
+    margin-right: 15px;
+    padding: 10px;
+    border: 2px solid #00c3ff;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover {
+    background: #00c3ff;
+    color: white;
+    transform: scale(1.2);
+}
+
+/* Profile Image */
+.hero-image img {
+    width: 350px;
+    border-radius: 20px;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        margin-top: 40px;
+        width: 250px;
+    }
+}

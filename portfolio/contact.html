@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Disha Raghav</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style1.css">
+
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+<!-- Particle Background -->
+<div id="particles-js"></div>
+
+<!-- Glow Cursor -->
+<div class="cursor"></div>
+
+<div class="container">
+
+    <header>
+        <div class="logo">Disha.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Contact <span>Disha Raghav</span></h1>
+
+            <!-- Typing Line -->
+            <h2><span id="typing"></span></h2>
+
+            <p>
+                Got an idea, collaboration, or opportunity in mind? Let’s build something bold and meaningful together.
+            </p>
+
+            <div class="contact-info">
+                <p>Email: disharaghav0@email.com</p>
+                <p>LinkedIn: http://www.linkedin.com/in/disha-raghav-300054386</p>
+                <p>Location: India</p>
+                <p>Instagram: im_dishaa.__</p>
+                <p>Contact No.: XXXXXXXX50</p>
+            </div>
+
+            <br>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="primary">Send Message</button>
+            </form>
+
+        </div>
+        <div class="hero-image">
+        <img src="contct.webp" alt="Futuristic Network Cubes">
+    </div>
+
+    </section>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* PARTICLE BACKGROUND */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#00f7ff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00f7ff",
+      opacity: 0.4,
+      width: 1
+    },
+    move: { enable: true, speed: 3 }
+  }
+});
+
+/* TYPING EFFECT */
+new Typed("#typing", {
+  strings: [
+    "Let's Collaborate",
+    "Open for Opportunities",
+    "Let’s Build Something Amazing"
+  ],
+  typeSpeed: 60,
+  backSpeed: 40,
+  loop: true
+});
+
+/* GLOW CURSOR */
+const cursor = document.querySelector(".cursor");
+
+document.addEventListener("mousemove", (e) => {
+  cursor.style.left = e.pageX + "px";
+  cursor.style.top = e.pageY + "px";
+});
+
+/* SIMPLE FORM SUBMIT ANIMATION */
+document.querySelector(".contact-form").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Message Sent Successfully 🚀");
+    this.reset();
+});
+
+</script>
+
+</body>
+</html>

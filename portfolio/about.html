@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Disha Raghav</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+<!-- Particle Background -->
+<div id="particles-js"></div>
+
+<!-- Glow Cursor -->
+<div class="cursor"></div>
+
+<div class="container">
+
+    <header>
+        <div class="logo">Disha.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>About <span>Disha Raghav</span></h1>
+
+            <!-- Typing Effect Line -->
+            <h2><span id="typing"></span></h2>
+
+            <p>
+                I'm Disha Raghav — a curious mind with a creative spark and a love for building bold digital experiences.
+                I don't just write code; I experiment, explore, and push boundaries to turn unconventional ideas into interactive realities.
+            </p>
+
+            <p>
+                With a strong interest in modern web technologies, I focus on creating responsive, dynamic, and visually striking interfaces.
+                I believe design should feel alive and technology should feel effortless.
+            </p>
+
+            <p>
+                Every project I build reflects innovation, attention to detail, and a mindset that refuses to settle for ordinary.
+            </p>
+        </div>
+        <div class="hero-image">
+            <img src="ia.jpg" alt="Futuristic Network Cubes">
+        </div>
+    </section>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* PARTICLE BACKGROUND */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#00f7ff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00f7ff",
+      opacity: 0.4,
+      width: 1
+    },
+    move: { enable: true, speed: 3 }
+  }
+});
+
+/* TYPING EFFECT */
+new Typed("#typing", {
+  strings: ["Creative Developer", "Innovative Thinker"],
+  typeSpeed: 60,
+  backSpeed: 40,
+  loop: true
+});
+
+/* GLOW CURSOR */
+const cursor = document.querySelector(".cursor");
+document.addEventListener("mousemove", (e)=>{
+  cursor.style.left = e.pageX + "px";
+  cursor.style.top = e.pageY + "px";
+});
+
+</script>
+
+</body>
+</html>

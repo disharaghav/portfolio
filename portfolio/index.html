@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Disha Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+<div class="cursor"></div>
+
+<div class="container">
+
+<header>
+    <div class="logo">Disha.</div>
+    <nav>
+        <a href="#" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Disha Raghav</span></h1>
+        <h2><span id="typing"></span></h2>
+
+        <p>
+        Hey, I'm Disha — a creative developer driven by curiosity and bold ideas.
+        I transform unconventional concepts into powerful digital experiences.
+        </p>
+
+        <div class="buttons">
+            <button class="primary">Hire Me</button>
+            <button class="outline">Let's Talk</button>
+        </div>
+
+        <div class="socials">
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <i class="fab fa-twitter"></i>
+            <a href="https://www.linkedin.com" target="_blank">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="disharaghav.jpeg" alt="Profile Image">
+    </div>
+</section>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* PARTICLES */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#00f7ff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00f7ff",
+      opacity: 0.4,
+      width: 1
+    },
+    move: { enable: true, speed: 3 }
+  }
+});
+
+/* TYPING EFFECT */
+new Typed("#typing", {
+  strings: ["Frontend Developer", "UI/UX Enthusiast", "Creative Thinker"],
+  typeSpeed: 60,
+  backSpeed: 40,
+  loop: true
+});
+
+/* GLOW CURSOR */
+const cursor = document.querySelector(".cursor");
+document.addEventListener("mousemove", (e)=>{
+  cursor.style.left = e.pageX + "px";
+  cursor.style.top = e.pageY + "px";
+});
+
+</script>
+
+</body>
+</html>

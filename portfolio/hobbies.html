@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Disha Raghav | Hobbies</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+<!-- Particle Background -->
+<div id="particles-js"></div>
+
+<!-- Glow Cursor -->
+<div class="cursor"></div>
+
+<div class="container">
+
+    <header>
+        <div class="logo">Disha.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="hobbies.html" class="active">Hobbies</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hobbies of <span>Disha Raghav</span></h1>
+
+            <!-- Typing Line -->
+            <h2><span id="typing"></span></h2>
+
+            <p>
+                Beyond coding and creativity, I enjoy exploring different dimensions of life that keep my mind sharp and inspired.
+            </p>
+
+            <p>
+                💡 <strong>Creative Exploration:</strong> I love experimenting with new ideas, designs, and concepts — building something unexpected.
+            </p>
+
+            <p>
+                📚 <strong>Learning & Growth:</strong> Constantly learning new skills and diving into topics that challenge my thinking.
+            </p>
+
+            <p>
+                🎧 <strong>Music & Focus Mode:</strong> Music fuels my creativity and helps me enter deep focus while building projects.
+            </p>
+
+            <p>
+                🧠 <strong>Strategic Thinking:</strong> I enjoy activities that challenge my logic and problem-solving abilities.
+            </p>
+
+        </div>
+        <div class="hero-image">
+            <img src="hobbies ai.jpg" alt="Futuristic Network Cubes">
+        </div>
+    </section>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* PARTICLES BACKGROUND */
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#00f7ff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#00f7ff",
+      opacity: 0.4,
+      width: 1
+    },
+    move: { enable: true, speed: 3 }
+  }
+});
+
+/* TYPING EFFECT */
+new Typed("#typing", {
+  strings: [
+    "Creative Mind",
+    "Always Learning",
+    "Strategic Thinker"
+  ],
+  typeSpeed: 60,
+  backSpeed: 40,
+  loop: true
+});
+
+/* GLOW CURSOR */
+const cursor = document.querySelector(".cursor");
+
+document.addEventListener("mousemove", (e) => {
+  cursor.style.left = e.pageX + "px";
+  cursor.style.top = e.pageY + "px";
+});
+
+</script>
+
+</body>
+</html>
